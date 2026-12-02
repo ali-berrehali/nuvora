@@ -1,0 +1,44 @@
+{
+  "author": "Medusa",
+  "bugs": {
+    "url": "https://github.com/medusajs/medusa/issues"
+  },
+  "description": "Cash on Delivery payment provider for Medusa",
+  "devDependencies": {
+    "@medusajs/framework": "2.23.1"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "files": [
+    "dist",
+    "AGENTS.md",
+    "!dist/**/__tests__",
+    "!dist/**/__mocks__",
+    "!dist/**/__fixtures__"
+  ],
+  "keywords": [
+    "medusa-plugin",
+    "medusa-plugin-payment"
+  ],
+  "license": "MIT",
+  "llms": "https://docs.medusajs.com/llms.txt",
+  "llmsFull": "https://docs.medusajs.com/llms-full.txt",
+  "main": "dist/index.js",
+  "mcpServer": "https://docs.medusajs.com/mcp",
+  "name": "@medusajs/payment-cod",
+  "peerDependencies": {
+    "@medusajs/framework": "2.23.1"
+  },
+  "repository": {
+    "directory": "packages/modules/providers/payment-cod",
+    "type": "git",
+    "url": "git+https://github.com/medusajs/medusa.git"
+  },
+  "scripts": {
+    "build": "yarn run -T rimraf dist && yarn run -T tsc --build ./tsconfig.json",
+    "test": "../../../../node_modules/.bin/jest --passWithNoTests src",
+    "watch": "yarn run -T tsc --watch"
+  },
+  "version": "2.23.1"
+}

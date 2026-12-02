@@ -1,0 +1,60 @@
+{
+  "author": "Medusa (https://medusajs.com)",
+  "bugs": {
+    "url": "https://github.com/medusajs/medusa/issues"
+  },
+  "description": "Medusa Plugin: point of sale checkout",
+  "devDependencies": {
+    "@medusajs/framework": "2.23.1"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./types": {
+      "import": "./.medusa/server/src/types/index.js",
+      "require": "./.medusa/server/src/types/index.js",
+      "types": "./.medusa/server/src/types/index.d.ts"
+    },
+    "./workflows": {
+      "import": "./.medusa/server/src/workflows/index.js",
+      "require": "./.medusa/server/src/workflows/index.js",
+      "types": "./.medusa/server/src/workflows/index.d.ts"
+    }
+  },
+  "files": [
+    ".medusa/server/**",
+    "AGENTS.md"
+  ],
+  "keywords": [
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa",
+    "plugin",
+    "pos",
+    "point of sale",
+    "checkout",
+    "receipt"
+  ],
+  "license": "MIT",
+  "llms": "https://docs.medusajs.com/llms.txt",
+  "llmsFull": "https://docs.medusajs.com/llms-full.txt",
+  "mcpServer": "https://docs.medusajs.com/mcp",
+  "name": "@medusajs/pos-plugin",
+  "peerDependencies": {
+    "@medusajs/framework": "2.23.1"
+  },
+  "repository": {
+    "directory": "packages/plugins/pos",
+    "type": "git",
+    "url": "git+https://github.com/medusajs/medusa.git"
+  },
+  "scripts": {
+    "build:plugin": "medusa plugin:build",
+    "dev": "medusa plugin:develop",
+    "link:watch": "medusa plugin:publish && medusa plugin:develop",
+    "prepare": "cross-env NODE_ENV=production yarn run build:plugin",
+    "test": "../../../node_modules/.bin/jest --bail --forceExit --testPathPatterns=src",
+    "watch": "medusa plugin:develop"
+  },
+  "version": "2.23.1"
+}

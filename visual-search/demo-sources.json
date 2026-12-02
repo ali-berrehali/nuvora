@@ -1,0 +1,184 @@
+[
+  {
+    "product_id": "backpack",
+    "name": "Red Backpack",
+    "file": "demo-catalog/backpack.jpg",
+    "size": [
+      683,
+      1024
+    ],
+    "title": "Boy with a Red Backpack Rock Climbing",
+    "creator": "Image Catalog",
+    "license": "cc0",
+    "source_page": "https://www.flickr.com/photos/132795455@N08/17383269281"
+  },
+  {
+    "product_id": "handbag",
+    "name": "Leather Handbag",
+    "file": "demo-catalog/handbag.jpg",
+    "size": [
+      1024,
+      683
+    ],
+    "title": "Leather Handbags",
+    "creator": "Mike Prince",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/70804987@N00/4782040554"
+  },
+  {
+    "product_id": "bottle",
+    "name": "Water Bottle",
+    "file": "demo-catalog/bottle.jpg",
+    "size": [
+      1024,
+      829
+    ],
+    "title": "Water bottles",
+    "creator": "Thad Zajdowicz",
+    "license": "cc0",
+    "source_page": "https://www.flickr.com/photos/40632439@N00/16466809032"
+  },
+  {
+    "product_id": "laptop",
+    "name": "Laptop",
+    "file": "demo-catalog/laptop.jpg",
+    "size": [
+      1024,
+      678
+    ],
+    "title": "Man Holding Laptop Computer Typing While Dog Watches",
+    "creator": "Image Catalog",
+    "license": "cc0",
+    "source_page": "https://www.flickr.com/photos/132795455@N08/17783465600"
+  },
+  {
+    "product_id": "phone",
+    "name": "Smartphone",
+    "file": "demo-catalog/phone.jpg",
+    "size": [
+      768,
+      1024
+    ],
+    "title": "HTC One (M8)",
+    "creator": "Janitors",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/65265630@N03/13445078483"
+  },
+  {
+    "product_id": "book",
+    "name": "Book",
+    "file": "demo-catalog/book.jpg",
+    "size": [
+      1024,
+      768
+    ],
+    "title": "Open book",
+    "creator": "Honou",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/9186550@N08/2936937247"
+  },
+  {
+    "product_id": "chair",
+    "name": "Wooden Chair",
+    "file": "demo-catalog/chair.jpg",
+    "size": [
+      685,
+      1023
+    ],
+    "title": "Lounge room, sofas, pillows, armchairs, end tables, lamps, art, wood walls, striped carpet, red and yellow, contemporary furniture, Renaisance Hotel, Schaumburg, Illinois, USA",
+    "creator": "Wonderlane",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/71401718@N00/8256700744"
+  },
+  {
+    "product_id": "clock",
+    "name": "Wall Clock",
+    "file": "demo-catalog/clock.jpg",
+    "size": [
+      1024,
+      990
+    ],
+    "title": "Early General Electric Colored Wall Clock",
+    "creator": "alexkerhead",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/26354629@N02/2658021420"
+  },
+  {
+    "product_id": "cup",
+    "name": "Coffee Mug",
+    "file": "demo-catalog/cup.jpg",
+    "size": [
+      1024,
+      738
+    ],
+    "title": "coffee mug",
+    "creator": "Steve A Johnson",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/14529257@N03/7106383471"
+  },
+  {
+    "product_id": "tie",
+    "name": "Necktie",
+    "file": "demo-catalog/tie.jpg",
+    "size": [
+      1023,
+      685
+    ],
+    "title": "Call center operator",
+    "creator": "aqua.mech",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/137169575@N04/24704515719"
+  },
+  {
+    "product_id": "backpack",
+    "name": "Hiking Backpack",
+    "file": "test-queries/backpack-query.jpg",
+    "size": [
+      1023,
+      769
+    ],
+    "title": "hiking backpack",
+    "creator": "andrew.petro",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/14362628@N00/207756390"
+  },
+  {
+    "product_id": "handbag",
+    "name": "Handbag",
+    "file": "test-queries/handbag-query.jpg",
+    "size": [
+      500,
+      407
+    ],
+    "title": "Transformers Tote Bag",
+    "creator": "deltaMike",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/86078640@N00/427489461"
+  },
+  {
+    "product_id": "bottle",
+    "name": "Glass Bottle",
+    "file": "test-queries/bottle-query.jpg",
+    "size": [
+      1024,
+      683
+    ],
+    "title": "tiny glass bottle love \u2665",
+    "creator": "my little red suitcase",
+    "license": "by",
+    "source_page": "https://www.flickr.com/photos/76603286@N08/16269723219"
+  },
+  {
+    "product_id": "laptop",
+    "name": "Laptop on Desk",
+    "file": "test-queries/laptop-query.jpg",
+    "size": [
+      1024,
+      683
+    ],
+    "title": "Compaq Presario laptop (top view)",
+    "creator": "Jytim",
+    "license": "by-sa",
+    "source_page": "https://commons.wikimedia.org/w/index.php?curid=29345660"
+  }
+]

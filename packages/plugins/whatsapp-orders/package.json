@@ -1,0 +1,57 @@
+{
+  "name": "@medusajs/whatsapp-orders-plugin",
+  "version": "2.23.1",
+  "description": "Medusa Plugin: place orders over WhatsApp",
+  "author": "Medusa (https://medusajs.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/medusajs/medusa.git",
+    "directory": "packages/plugins/whatsapp-orders"
+  },
+  "bugs": {
+    "url": "https://github.com/medusajs/medusa/issues"
+  },
+  "files": [
+    ".medusa/server/**",
+    "AGENTS.md"
+  ],
+  "llms": "https://docs.medusajs.com/llms.txt",
+  "llmsFull": "https://docs.medusajs.com/llms-full.txt",
+  "mcpServer": "https://docs.medusajs.com/mcp",
+  "exports": {
+    "./package.json": "./package.json",
+    "./workflows": {
+      "import": "./.medusa/server/src/workflows/index.js",
+      "types": "./.medusa/server/src/workflows/index.d.ts",
+      "require": "./.medusa/server/src/workflows/index.js"
+    },
+    "./types": {
+      "import": "./.medusa/server/src/types/index.js",
+      "types": "./.medusa/server/src/types/index.d.ts",
+      "require": "./.medusa/server/src/types/index.js"
+    }
+  },
+  "keywords": [
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa",
+    "plugin",
+    "whatsapp"
+  ],
+  "scripts": {
+    "build:plugin": "medusa plugin:build",
+    "dev": "medusa plugin:develop",
+    "prepare": "cross-env NODE_ENV=production yarn run build:plugin",
+    "link:watch": "medusa plugin:publish && medusa plugin:develop",
+    "test": "../../../node_modules/.bin/jest --bail --forceExit --testPathPatterns=src",
+    "watch": "medusa plugin:develop"
+  },
+  "devDependencies": {
+    "@medusajs/framework": "2.23.1"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": "2.23.1"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@models": [
+        "./src/models"
+      ],
+      "@repositories": [
+        "./src/repositories"
+      ],
+      "@services": [
+        "./src/services"
+      ],
+      "@types": [
+        "./src/types"
+      ],
+      "@utils": [
+        "./src/utils"
+      ]
+    }
+  },
+  "extends": "../../../../_tsconfig.base.json"
+}

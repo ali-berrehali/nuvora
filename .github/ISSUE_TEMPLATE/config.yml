@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature Request
+    url: https://github.com/ali-berrehali/nuvora/discussions/categories/feature-requests
+    about: Use GitHub Discussions to open a feature request.
+  - name: Ask a question
+    url: https://github.com/ali-berrehali/nuvora/issues
+    about: Open an issue to ask a question.
