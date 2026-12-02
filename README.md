@@ -1,5 +1,7 @@
 # Nuvora
 
+> ✨ Commerce, Reimagined — 🔍 Visual Search • 💵 Cash on Delivery • 💬 WhatsApp Orders • 🚚 Delivery Zones • 🧾 POS Mode • 📣 Marketing Automation
+
 Nuvora is a commerce platform with a built-in framework for customization. Use it to build B2B or DTC stores, marketplaces, distributor platforms, PoS systems, and other applications that need commerce primitives such as products, carts, orders, and payments, without reinventing core commerce logic.
 
 ## What Nuvora adds
