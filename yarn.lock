@@ -3559,6 +3559,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@medusajs/delivery-zones-plugin@workspace:packages/plugins/delivery-zones":
+  version: 0.0.0-use.local
+  resolution: "@medusajs/delivery-zones-plugin@workspace:packages/plugins/delivery-zones"
+  dependencies:
+    "@medusajs/framework": "npm:2.23.1"
+  peerDependencies:
+    "@medusajs/framework": 2.23.1
+  languageName: unknown
+  linkType: soft
+
 "@medusajs/deps@npm:2.23.1, @medusajs/deps@workspace:packages/deps":
   version: 0.0.0-use.local
   resolution: "@medusajs/deps@workspace:packages/deps"
@@ -3939,7 +3949,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@medusajs/medusa-oas-cli@npm:2.23.1, @medusajs/medusa-oas-cli@workspace:packages/cli/oas/medusa-oas-cli":
+"@medusajs/marketing-automation-plugin@workspace:packages/plugins/marketing-automation":
+  version: 0.0.0-use.local
+  resolution: "@medusajs/marketing-automation-plugin@workspace:packages/plugins/marketing-automation"
+  dependencies:
+    "@medusajs/framework": "npm:2.23.1"
+  peerDependencies:
+    "@medusajs/framework": 2.23.1
+  languageName: unknown
+  linkType: soft
+
+"@medusajs/medusa-oas-cli@workspace:packages/cli/oas/medusa-oas-cli":
   version: 0.0.0-use.local
   resolution: "@medusajs/medusa-oas-cli@workspace:packages/cli/oas/medusa-oas-cli"
   dependencies:
@@ -4098,15 +4118,6 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@medusajs/oas-github-ci@workspace:packages/cli/oas/oas-github-ci":
-  version: 0.0.0-use.local
-  resolution: "@medusajs/oas-github-ci@workspace:packages/cli/oas/oas-github-ci"
-  dependencies:
-    "@medusajs/medusa-oas-cli": "npm:2.23.1"
-    execa: "npm:^10.2.1"
-  languageName: unknown
-  linkType: soft
-
 "@medusajs/orchestration@npm:2.23.1, @medusajs/orchestration@workspace:packages/core/orchestration":
   version: 0.0.0-use.local
   resolution: "@medusajs/orchestration@workspace:packages/core/orchestration"
@@ -4140,6 +4151,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@medusajs/payment-cod@workspace:packages/modules/providers/payment-cod":
+  version: 0.0.0-use.local
+  resolution: "@medusajs/payment-cod@workspace:packages/modules/providers/payment-cod"
+  dependencies:
+    "@medusajs/framework": "npm:2.23.1"
+  peerDependencies:
+    "@medusajs/framework": 2.23.1
+  languageName: unknown
+  linkType: soft
+
 "@medusajs/payment-stripe@npm:2.23.1, @medusajs/payment-stripe@workspace:packages/modules/providers/payment-stripe":
   version: 0.0.0-use.local
   resolution: "@medusajs/payment-stripe@workspace:packages/modules/providers/payment-stripe"
@@ -4158,6 +4179,16 @@ __metadata:
     "@medusajs/framework": "npm:2.23.1"
     "@medusajs/test-utils": "npm:2.23.1"
     stripe: "npm:^23.1.0"
+  peerDependencies:
+    "@medusajs/framework": 2.23.1
+  languageName: unknown
+  linkType: soft
+
+"@medusajs/pos-plugin@workspace:packages/plugins/pos":
+  version: 0.0.0-use.local
+  resolution: "@medusajs/pos-plugin@workspace:packages/plugins/pos"
+  dependencies:
+    "@medusajs/framework": "npm:2.23.1"
   peerDependencies:
     "@medusajs/framework": 2.23.1
   languageName: unknown
@@ -4477,6 +4508,16 @@ __metadata:
     ulid: "npm:^3.0.2"
   peerDependencies:
     express: ^5.3.0
+  languageName: unknown
+  linkType: soft
+
+"@medusajs/whatsapp-orders-plugin@workspace:packages/plugins/whatsapp-orders":
+  version: 0.0.0-use.local
+  resolution: "@medusajs/whatsapp-orders-plugin@workspace:packages/plugins/whatsapp-orders"
+  dependencies:
+    "@medusajs/framework": "npm:2.23.1"
+  peerDependencies:
+    "@medusajs/framework": 2.23.1
   languageName: unknown
   linkType: soft
 
