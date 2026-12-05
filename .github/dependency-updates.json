@@ -12,7 +12,8 @@
   "ignore": ["@medusajs/*", "create-medusa-app", "medusa-*"],
   "holdMajors": {
     "@mikro-orm/*": "MikroORM majors are migrated manually, outside the weekly run",
-    "typescript": "stays on TypeScript 6 until TypeScript 7.1"
+    "typescript": "stays on TypeScript 6 until TypeScript 7.1",
+    "tar": "build-time only (node-gyp, node-pre-gyp); tar 8 drops the Node stream from tar.extract() that node-gyp uses, so move once node-gyp supports it"
   },
   "groups": [
     {
