@@ -326,7 +326,7 @@ describe("CashOnDeliveryProviderService", () => {
 
       const result = await service.getWebhookActionAndData({
         data: {},
-        rawData: {},
+        rawData: "",
         headers: {},
       })
 
