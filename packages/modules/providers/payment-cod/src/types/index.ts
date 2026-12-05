@@ -47,7 +47,7 @@ export type CashOnDeliveryStatus =
 /**
  * The data stored on the payment session and payment records.
  */
-export interface CashOnDeliveryData {
+export type CashOnDeliveryData = {
   /** Session id, `cod_<random>`. */
   id: string
   /** Always `"cash_on_delivery"`. */
