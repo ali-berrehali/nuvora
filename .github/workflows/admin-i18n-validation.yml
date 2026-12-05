@@ -29,7 +29,7 @@ jobs:
       - name: Validate i18n translations
         working-directory: packages/admin/dashboard
         run: |
-          git diff --name-only --diff-filter=A origin/develop HEAD -- src/i18n/translations > i18n_added_files.txt
+          git diff --name-only --diff-filter=A ${{ github.event.pull_request.base.sha }} HEAD -- src/i18n/translations > i18n_added_files.txt
 
           cat i18n_added_files.txt
 
