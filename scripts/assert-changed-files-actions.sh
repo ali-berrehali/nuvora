@@ -5,14 +5,14 @@ GREP_PATTERN=$1
 
 if [ "$IS_CI" = true ]; then
   git config --local url."https://github.com/".insteadOf git@github.com:
-  git config --local user.name "Medusajs Bot"
-  git config --local user.email "core@medusa-commerce.com"
+  git config --local user.name "github-actions[bot]"
+  git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
   git fetch origin
-  git merge --no-edit origin/master
+  git merge --no-edit origin/main
 
   if [ $? -ne 0 ]; then
-    echo "Branch has conflicts with master, rolling back test."
+    echo "Branch has conflicts with main, rolling back test."
     git merge --abort
   fi
 
@@ -24,7 +24,7 @@ fi
 # Make sure that we are diffing towards the right branch, in github actions this is different
 # depending on whether or not we are creating a pull request or not.
 [ ! -z ${GITHUB_BASE_REF} ] && HAS_BASE=true || HAS_BASE=false
-[ HAS_BASE = true ] && COMPARE="${GITHUB_BASE_REF#refs/heads/}" || COMPARE="develop"
+[ "$HAS_BASE" = true ] && COMPARE="${GITHUB_BASE_REF#refs/heads/}" || COMPARE="main"
 FILES_COUNT="$(git diff-tree --no-commit-id --name-only -r origin/"$COMPARE" | grep -E "$GREP_PATTERN" -c)"
 
 if [ "$IS_CI" = true ]; then
