@@ -3563,7 +3563,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@medusajs/delivery-zones-plugin@workspace:packages/plugins/delivery-zones"
   dependencies:
+    "@medusajs/cli": "npm:2.23.1"
     "@medusajs/framework": "npm:2.23.1"
+    cross-env: "npm:^10.1.0"
   peerDependencies:
     "@medusajs/framework": 2.23.1
   languageName: unknown
@@ -3953,7 +3955,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@medusajs/marketing-automation-plugin@workspace:packages/plugins/marketing-automation"
   dependencies:
+    "@medusajs/cli": "npm:2.23.1"
     "@medusajs/framework": "npm:2.23.1"
+    cross-env: "npm:^10.1.0"
   peerDependencies:
     "@medusajs/framework": 2.23.1
   languageName: unknown
@@ -4188,7 +4192,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@medusajs/pos-plugin@workspace:packages/plugins/pos"
   dependencies:
+    "@medusajs/cli": "npm:2.23.1"
     "@medusajs/framework": "npm:2.23.1"
+    cross-env: "npm:^10.1.0"
   peerDependencies:
     "@medusajs/framework": 2.23.1
   languageName: unknown
@@ -4515,7 +4521,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@medusajs/whatsapp-orders-plugin@workspace:packages/plugins/whatsapp-orders"
   dependencies:
+    "@medusajs/cli": "npm:2.23.1"
     "@medusajs/framework": "npm:2.23.1"
+    cross-env: "npm:^10.1.0"
   peerDependencies:
     "@medusajs/framework": 2.23.1
   languageName: unknown
