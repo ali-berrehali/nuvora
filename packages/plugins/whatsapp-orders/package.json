@@ -49,7 +49,9 @@
     "watch": "medusa plugin:develop"
   },
   "devDependencies": {
-    "@medusajs/framework": "2.23.1"
+    "@medusajs/cli": "2.23.1",
+    "@medusajs/framework": "2.23.1",
+    "cross-env": "^10.1.0"
   },
   "peerDependencies": {
     "@medusajs/framework": "2.23.1"
