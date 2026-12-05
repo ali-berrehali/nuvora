@@ -1,0 +1,62 @@
+name: Visual Search
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "visual-search/**"
+      - ".github/workflows/visual-search.yml"
+  pull_request:
+    paths:
+      - "visual-search/**"
+      - ".github/workflows/visual-search.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: visual-search-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Visual search end-to-end test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: visual-search
+    env:
+      # Keep ultralytics from pip-installing extras at runtime.
+      YOLO_AUTOINSTALL: "false"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: visual-search/requirements.txt
+
+      # CPU builds keep the install small; the default PyPI wheels pull CUDA.
+      - name: Install PyTorch (CPU)
+        run: >-
+          pip install
+          torch==2.15.0 torchvision==0.29.2
+          --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache YOLO weights
+        uses: actions/cache@v4
+        with:
+          path: visual-search/*.pt
+          key: yolo-weights-yolov8m-v1
+
+      - name: Run tests
+        run: python test_visual_search.py
+
