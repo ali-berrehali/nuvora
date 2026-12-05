@@ -3,7 +3,7 @@
   "changelog": [
     "@changesets/changelog-github",
     {
-      "repo": "medusajs/medusa"
+      "repo": "ali-berrehali/nuvora"
     }
   ],
   "commit": false,
@@ -16,7 +16,7 @@
   ],
   "linked": [],
   "access": "public",
-  "baseBranch": "develop",
+  "baseBranch": "main",
   "updateInternalDependencies": "patch",
   "ignore": [
     "integration-tests-modules"
