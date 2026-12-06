@@ -1,7 +1,7 @@
 {
-  "author": "Medusa (https://medusajs.com)",
+  "author": "Ali Berrehail",
   "bugs": {
-    "url": "https://github.com/medusajs/medusa/issues"
+    "url": "https://github.com/ali-berrehali/nuvora/issues"
   },
   "description": "Medusa Plugin: zone-based delivery quotes",
   "devDependencies": {
@@ -47,7 +47,7 @@
   "repository": {
     "directory": "packages/plugins/delivery-zones",
     "type": "git",
-    "url": "git+https://github.com/medusajs/medusa.git"
+    "url": "git+https://github.com/ali-berrehali/nuvora.git"
   },
   "scripts": {
     "build:plugin": "medusa plugin:build",

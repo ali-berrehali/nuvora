@@ -23,4 +23,5 @@ jobs:
           days-before-pr-stale: 15
           days-before-issue-close: 3
           days-before-pr-close: 5
+          exempt-pr-labels: "dependencies,security"
           operations-per-run: 500

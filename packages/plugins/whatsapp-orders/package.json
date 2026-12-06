@@ -2,15 +2,15 @@
   "name": "@medusajs/whatsapp-orders-plugin",
   "version": "2.23.1",
   "description": "Medusa Plugin: place orders over WhatsApp",
-  "author": "Medusa (https://medusajs.com)",
+  "author": "Ali Berrehail",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/medusajs/medusa.git",
+    "url": "git+https://github.com/ali-berrehali/nuvora.git",
     "directory": "packages/plugins/whatsapp-orders"
   },
   "bugs": {
-    "url": "https://github.com/medusajs/medusa/issues"
+    "url": "https://github.com/ali-berrehali/nuvora/issues"
   },
   "files": [
     ".medusa/server/**",

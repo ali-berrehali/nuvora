@@ -3,7 +3,7 @@
 # bumps; alert-driven security PRs still flow (they ignore this limit) and are
 # grouped into a single PR per ecosystem. Requires "Dependabot security updates"
 # enabled in Settings. This file does NOT change which alerts are raised —
-# alert noise is handled by auto-triage rules + the triage script.
+# alert noise is handled by Dependabot auto-triage rules.
 version: 2
 updates:
   # Root workspace lockfile — the tree behind all workspace packages
@@ -21,6 +21,19 @@ updates:
 
   - package-ecosystem: "github-actions"
     directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    labels: ["dependencies"]
+    groups:
+      security-updates:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  # Python visual-search service. torch/torchvision are pinned in the CI
+  # workflow and README, not in requirements.txt.
+  - package-ecosystem: "pip"
+    directory: "/visual-search"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 0

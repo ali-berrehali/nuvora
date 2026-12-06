@@ -79,7 +79,7 @@
     "eslint-plugin-unused-imports": "^4.4.1",
     "expect-type": "^1.4.0",
     "express": "^5.3.0",
-    "glob": "14.0.2",
+    "glob": "14.0.6",
     "globals": "^14.0.0",
     "ioredis": "^6.0.0",
     "jest": "^30.5.2",
@@ -135,7 +135,7 @@
     "validate:http-types": "yarn workspace @medusajs/http-types-generator validate:http-types",
     "medusa-oas": "yarn ./packages/cli/oas/medusa-oas-cli run medusa-oas",
     "release:snapshot": "changeset publish --tag snapshot",
-    "release:next": "chgstangeset publish --no-git-tags --snapshot --tag next",
+    "release:next": "changeset publish --no-git-tags --snapshot --tag next",
     "version:next": "changeset version --snapshot next",
     "release": "changeset publish",
     "version": "changeset version && yarn install --no-immutable"

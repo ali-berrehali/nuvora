@@ -21,8 +21,10 @@ runs:
           integration-tests/*/node_modules
           .pnp.*
         key: ${{ runner.os }}-yarn-${{inputs.extension}}-v8-${{ hashFiles('**/yarn.lock') }}-4
+        # Prefix of the key above, so a lockfile change restores the newest
+        # cache and `yarn install` only fetches what changed.
         restore-keys: |
-          ${{ runner.os }}-yarn-${{inputs.extension}}-v8-4
+          ${{ runner.os }}-yarn-${{inputs.extension}}-v8-
       # We want to only bootstrap and install if no cache is found.
     - run: yarn install --immutable --inline-builds
       shell: bash

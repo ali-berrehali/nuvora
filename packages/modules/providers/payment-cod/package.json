@@ -1,7 +1,7 @@
 {
-  "author": "Medusa",
+  "author": "Ali Berrehail",
   "bugs": {
-    "url": "https://github.com/medusajs/medusa/issues"
+    "url": "https://github.com/ali-berrehali/nuvora/issues"
   },
   "description": "Cash on Delivery payment provider for Medusa",
   "devDependencies": {
@@ -33,7 +33,7 @@
   "repository": {
     "directory": "packages/modules/providers/payment-cod",
     "type": "git",
-    "url": "git+https://github.com/medusajs/medusa.git"
+    "url": "git+https://github.com/ali-berrehali/nuvora.git"
   },
   "scripts": {
     "build": "yarn run -T rimraf dist && yarn run -T tsc --build ./tsconfig.json",
