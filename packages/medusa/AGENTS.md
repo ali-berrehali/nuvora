@@ -68,7 +68,7 @@ export default defineMiddlewares({
 - `yarn build`, `yarn watch`, `yarn test` (unit tests under `src`, excluding `integration-tests`), `yarn test:integration` (`src/**/integration-tests/__tests__`, currently `src/commands/plugin/db`).
 - Single unit test: `../../node_modules/.bin/jest src/api/__tests__/middlewares.spec.ts`.
 - API route behavior is tested in `integration-tests/http/__tests__/<resource>/{admin,store}/*.spec.ts` with `medusaIntegrationTestRunner` (needs Postgres). The suite loads packages from `dist`, so rebuild what you changed first (`yarn workspace @medusajs/medusa build`), then from `integration-tests/http`: `yarn build && yarn test:integration __tests__/product/admin/product.spec.ts`.
-- New or changed route: add the HTTP request/response types in `packages/core/types/src/http/<resource>/`, the JS SDK method in `packages/core/js-sdk/src/{admin,store}/`, and TSDoc/OAS per `www/apps/api-reference/CLAUDE.md`.
+- New or changed route: add the HTTP request/response types in `packages/core/types/src/http/<resource>/`, the JS SDK method in `packages/core/js-sdk/src/{admin,store}/`, and TSDoc/OAS per `www/apps/api-reference/AGENTS.md`.
 - New store route: define `defaults` + `allowed` in its `query-config.ts` with `buildAllowedFields()` / `prefixAllowedFields()` from `src/api/store/utils/allowed-fields.ts`. List nested fields explicitly (`variants.sku`), not whole relations.
 - New module/provider package: add it to `dependencies` and add `src/modules/<name>.ts` following the existing pattern (including `discoveryPath`).
 

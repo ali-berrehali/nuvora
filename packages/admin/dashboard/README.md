@@ -114,10 +114,6 @@ New keys are inserted next to their neighbors in `en.json`, and existing keys ke
 - It's empty or not a string.
 - Its `{{placeholders}}` or `<0>` tags don't match the English text. Plural forms may add or drop `{{count}}`.
 
-### Automated sync
-
-The [Admin i18n Sync](../../../.github/workflows/admin-i18n-sync.yml) workflow runs daily. It finds missing translations, translates them with Claude, and opens a PR on the `chore/admin-i18n-sync-translations` branch. It skips runs while a previous sync PR is still open.
-
 ## Resources
 
 - [Admin Development](https://docs.medusajs.com/learn/fundamentals/admin)

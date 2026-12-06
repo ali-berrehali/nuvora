@@ -1,4 +1,4 @@
-# Build environment for Anthropic's OSS Scanner (https://github.com/anthropics/oss-scanner).
+# Build environment for the OSS scanner.
 # The scanner builds this file with the repository root as the build context, then runs the audit with no network
 # access, so everything the build and the tests need is installed here. Mirrors .github/workflows/action.yml:
 # Node 22, `yarn install --immutable`, `yarn build`, and a local Postgres + Redis for the integration tests.

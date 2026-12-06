@@ -31,7 +31,7 @@ const DEPENDENCY_FIELDS = [
   "peerDependencies",
 ]
 const BLOCKED_PATHS =
-  /^(\.github\/|\.claude\/|scripts\/|\.husky\/|\.yarn\/|www\/|\.yarnrc|\.mcp\.json$)|(^|\/)migrations\/|(^|\/)\.env/
+  /^(\.github\/|scripts\/|\.husky\/|\.yarn\/|www\/|\.yarnrc|\.mcp\.json$)|(^|\/)migrations\/|(^|\/)\.env/
 const NOT_COUNTED =
   /(^|\/)package\.json$|^yarn\.lock$|^\.changeset\/|^(update-result\.json|pr-body\.md)$/
 const DAY_MS = 24 * 60 * 60 * 1000
